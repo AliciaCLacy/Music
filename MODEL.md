@@ -10,8 +10,8 @@ Innovation percentage declaration (Alicia C. Lacy, November 10, 2026): 80% human
 - **Model name on record:** alicia-c-lacy/music
 - **Ollama account:** notableradio (notableradio@icloud.com) — on Ollama it publishes under her account namespace as **notableradio/music**
 - **Base model:** glm-5.3-flash — the model her Ollama account verifiably runs (first real reply received December 8, 2026, through the secure connector)
-- **Source package:** `~/workspace/maat-build/packages/music/` (PACKAGE.md, December 8, 2026) — GitHub repository AliciaCLacy/Music, 3 files packaged, 1 commit (2025-01-16 — the earliest commit in her whole record, authored as GoddessMyriad)
-- **Definition file:** `Modelfile`, beside this card, in `~/workspace/maat-build/models/music/`
+- **Source package:** (PACKAGE.md, December 8, 2026) — GitHub repository AliciaCLacy/Music, 3 files packaged, 1 commit (2025-01-16 — the earliest commit in her whole record, authored as GoddessMyriad)
+- **Definition file:** `Modelfile`, beside this card
 
 ## What the model carries
 
